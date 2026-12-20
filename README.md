@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi everyone, I'm RavenCosmic83
 
-<!--
-**RavenCosmic83/RavenCosmic83** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Curious developer, occasional writer. Full-stack developer.
 
-Here are some ideas to get you started:
+> Hello! I'm a frontend engineer. Mostly C#. Learning Portuguese & Hindi.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💬 Ask me about CSS
+- 📍 Based in Turin Italy
+- 🗣️ Vietnamese & Catalan speaker
+- 🔭 Currently building a Rust rewrite of something
+- databases
+- open source
+- distributed systems
+- 🔨 Building a static site generator
+- 🧪 Exploring Linux
+- Enjoys kayaking and photography
+- Will happily debate editor themes
+- `Lua`
+- `Python & Django`
+- `Scala`
+- `Kotlin & Android`
+- `Python & FastAPI`
+- `TypeScript & Node.js`
+- `Elixir`
+
+_Thanks for stopping by!_
